@@ -1,5 +1,19 @@
 # Demo Chat Interface
 
+## Dependencies installation
+
+Install all project dependencies:
+
+```bash
+yarn
+```
+
+Or alternatively:
+
+```bash
+yarn install
+```
+
 ## Environment Configuration
 
 This application uses environment variables to configure the API endpoint and other settings. The environment variables are loaded from a `.env.local` file and processed by the `setup_env_config.sh` script.
@@ -12,7 +26,7 @@ This application uses environment variables to configure the API endpoint and ot
 
 ### Available Environment Variables
 
-Based on the `setup_env_config.sh` file, you can configure the following variables in your `.env.local` file:
+Based on the `setup_env_config.sh` file, you can configure the following variables in your `.env.local` file :
 
 ```bash
 # API endpoint URL (default: http://localhost:8000)
