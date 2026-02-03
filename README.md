@@ -5,12 +5,6 @@
 Install all project dependencies:
 
 ```bash
-yarn
-```
-
-Or alternatively:
-
-```bash
 yarn install
 ```
 
